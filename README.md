@@ -41,7 +41,7 @@ Este sistema permite:
 
 ## 🔁 ChangeLog
 
-Veja [CHANGELOG.md](CHANGELOG.md) para detalhes das alterações por versão.
+Veja [CHANGELOG.md](https://github.com/luigimilanez/Projeto-Final-CleanCode/blob/main/ChangeLog.md) para detalhes das alterações por versão.
 
 ---
 
